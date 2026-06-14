@@ -88,7 +88,7 @@ GBM E[S_T] simulated 105.02 vs closed form 105.13
 
 ## Part of a four-project quant-research suite
 
-1. **signal-backtester** — leakage-free backtesting & evaluation core.
-2. **ml-alpha-pipeline** — ML signal research on top of it.
-3. **numerics-from-scratch** — this repo: the maths under the hood.
-4. **microstructure-alpha** — order-flow-imbalance prediction.
+1. [signal-backtester](https://github.com/tejeshvenkat/signal-backtester) — leakage-free backtesting & evaluation core.
+2. [ml-alpha-pipeline](https://github.com/tejeshvenkat/ml-alpha-pipeline) — ML signal research on top of it.
+3. [numerics-from-scratch](https://github.com/tejeshvenkat/numerics-from-scratch) — this repo: the maths under the hood.
+4. [microstructure-alpha](https://github.com/tejeshvenkat/microstructure-alpha) — order-flow-imbalance prediction.
